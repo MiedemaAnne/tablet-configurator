@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tablet Configurator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <p class="eyebrow">Tablet Configurator</p>
+      <h1>Find compatible products</h1>
+
+      <nav id="breadcrumb" class="breadcrumb" aria-label="Current selection"></nav>
+
+      <div class="layout">
+        <section class="left-panel">
+          <div class="option-section">
+            <h2>Brand</h2>
+            <div id="brand-buttons" class="option-buttons" aria-label="Available brands"></div>
+          </div>
+
+          <div id="series-section" class="option-section" hidden>
+            <h2>Series</h2>
+            <div id="series-buttons" class="option-buttons" aria-label="Available series"></div>
+          </div>
+
+          <div id="size-section" class="option-section" hidden>
+            <h2>Size</h2>
+            <div id="size-buttons" class="option-buttons" aria-label="Available sizes"></div>
+          </div>
+
+          <div class="option-section">
+            <h2>Application</h2>
+            <div id="mount-category-buttons" class="option-buttons" aria-label="Mount categories"></div>
+          </div>
+
+          <div id="mount-option-section" class="option-section" hidden>
+            <h2 id="mount-option-title">Mount option</h2>
+            <div id="mount-option-buttons" class="option-buttons" aria-label="Mount options"></div>
+          </div>
+
+          <div id="mount-extra-section" class="option-section" hidden>
+            <h2 id="mount-extra-title">Mount extra</h2>
+            <div id="mount-extra-buttons" class="option-buttons" aria-label="Mount extras"></div>
+          </div>
+        </section>
+
+        <section class="right-panel" aria-live="polite">
+          <h2>Compatible models</h2>
+          <ul id="models-list" class="models-list"></ul>
+        </section>
+      </div>
+
+      <section class="result-panel" aria-live="polite">
+        <h2 id="result-title" hidden>Selected configuration</h2>
+        <div class="result-layout">
+          <div id="casing-results" class="casing-results"></div>
+          <aside class="solution-preview" aria-label="Lifestyle solution preview">
+            <div class="solution-preview-box">
+              Lifestyle image placeholder
+            </div>
+          </aside>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
